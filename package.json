@@ -60,7 +60,7 @@
     "cli-table3": "^0.6.5",
     "commander": "^14.0.0",
     "gray-matter": "^4.0.3",
-    "minisearch": "^7.1.2",
+    "minisearch": "^7.3.0",
     "zod": "^4.6.7"
   }
 }
